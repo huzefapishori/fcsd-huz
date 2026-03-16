@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-container">
+  <h2>Login</h2>
+
+  <form id="loginForm">
+
+    <div class="input-group">
+      <label>Email</label>
+      <input type="text" id="email">
+      <small class="error" id="emailError"></small>
+    </div>
+
+    <div class="input-group">
+      <label>Password</label>
+      <input type="password" id="password">
+      <small class="error" id="passwordError"></small>
+    </div>
+
+    <button type="submit">Login</button>
+
+    <p id="successMessage"></p>
+
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
